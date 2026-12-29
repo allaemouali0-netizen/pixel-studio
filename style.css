@@ -1,0 +1,283 @@
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #080d18;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* MENÚ */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background-color: #0d1423;
+}
+
+.logo {
+    font-size: 25px;
+    color: white;
+}
+
+.logo span {
+    color: #168cff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #168cff;
+}
+
+/* INICIO */
+
+.inicio {
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.etiqueta {
+    color: #168cff;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 48px;
+    max-width: 750px;
+    margin-bottom: 20px;
+}
+
+h1 span {
+    color: #168cff;
+}
+
+.descripcion {
+    color: #aab5c8;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #168cff;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.boton:hover {
+    background-color: #0064c8;
+}
+
+/* SERVICIOS */
+
+.servicios {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.servicios h2 {
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.tarjetas {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.tarjeta {
+    background-color: #111d30;
+    padding: 35px 25px;
+    border: 1px solid #203a5c;
+    border-radius: 12px;
+    flex: 1;
+}
+
+.tarjeta h3 {
+    color: #168cff;
+    margin-bottom: 15px;
+}
+
+.tarjeta p {
+    color: #aab5c8;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background-color: #0d1423;
+    color: #aab5c8;
+    text-align: center;
+    padding: 25px;
+}
+/* FORMULARIO DE CONTACTO */
+
+.contacto {
+    padding: 70px 20px;
+    text-align: center;
+    background-color: #0d1423;
+}
+
+.contacto h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.contacto > p {
+    color: #aab5c8;
+    margin-bottom: 25px;
+}
+
+#formulario {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#formulario input,
+#formulario textarea {
+    padding: 15px;
+    border: 1px solid #203a5c;
+    border-radius: 8px;
+    background-color: #111d30;
+    color: white;
+    font-size: 16px;
+}
+
+#formulario textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#formulario button {
+    padding: 15px;
+    background-color: #168cff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#formulario button:hover {
+    background-color: #0064c8;
+}
+/* DISEÑO PARA MÓVILES */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .tarjetas {
+        flex-direction: column;
+    }
+
+    .tarjeta {
+        width: 100%;
+    }
+
+}
+#trabajos {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+#trabajos h2 {
+    color: #00aaff;
+    font-size: 32px;
+}
+
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.galeria img {
+    width: 280px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.galeria img {
+    transition: transform 0.3s ease;
+}
+
+.galeria img:hover {
+    transform: scale(1.08);
+}
+.subir {
+    background: #008cff;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 20px;
+    transition: 0.3s;
+}
+
+.subir:hover {
+    background: #005bb5;
+    transform: scale(1.05);
+}
+section {
+    animation: aparecer 1s ease;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+html {
+    scroll-behavior: smooth;
+}
