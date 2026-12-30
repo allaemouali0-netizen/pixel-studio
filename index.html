@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,52 +9,62 @@
 <body>
     <header>
         <h2 class="logo">PIXEL<span>STUDIO</span></h2>
-        <nav>
-            <a href="#inicio">Inicio</a>
-            <a href="#servicios">Servicios</a>
-            <a href="#trabajos">Trabajos</a>
-            <a href="#contacto">Contacto</a>
-        </nav>
+        <div class="header-controls">
+            <label class="sr-only" for="language-select">Seleccionar idioma</label>
+            <select id="language-select" aria-label="Seleccionar idioma">
+                <option value="es">🇪🇸 Español</option>
+                <option value="en">🇬🇧 English</option>
+                <option value="fr">🇫🇷 Français</option>
+                <option value="ar">🇲🇦 العربية</option>
+                <option value="de">🇩🇪 Deutsch</option>
+            </select>
+            <nav>
+                <a href="#inicio" data-i18n="nav_home">Inicio</a>
+                <a href="#servicios" data-i18n="nav_services">Servicios</a>
+                <a href="#trabajos" data-i18n="nav_work">Trabajos</a>
+                <a href="#contacto" data-i18n="nav_contact">Contacto</a>
+            </nav>
+        </div>
     </header>
     <main>
         <section class="inicio" id="inicio">
-            <p class="etiqueta">CREATIVIDAD DIGITAL</p>
-            <h1>Diseñamos el futuro de tu <span>marca.</span></h1>
-            <p class="descripcion">Creamos diseños modernos y páginas web para hacer crecer tu negocio.</p>
-            <a href="#servicios" class="boton" onclick="saludar()">Descubrir servicios</a>
+            <p class="etiqueta" data-i18n="tagline">CREATIVIDAD DIGITAL</p>
+            <h1><span class="headline-before" data-i18n="headline_before">Diseñamos el futuro de tu</span> <span data-i18n="headline_highlight">marca.</span></h1>
+            <p class="descripcion" data-i18n="description">Creamos diseños modernos y páginas web para hacer crecer tu negocio.</p>
+            <a href="#servicios" class="boton" onclick="saludar()" data-i18n="discover">Descubrir servicios</a>
         </section>
         <section class="servicios" id="servicios">
-            <h2>Nuestros servicios</h2>
+            <h2 data-i18n="services_title">Nuestros servicios</h2>
             <div class="tarjetas">
-                <article class="tarjeta"><h3>Diseño web</h3><p>Páginas web modernas y profesionales.</p></article>
-                <article class="tarjeta"><h3>Diseño gráfico</h3><p>Carteles, logotipos y publicidad.</p></article>
-                <article class="tarjeta"><h3>Redes sociales</h3><p>Contenido visual para tu negocio.</p></article>
+                <article class="tarjeta"><h3 data-i18n="web_design">Diseño web</h3><p data-i18n="web_design_desc">Páginas web modernas y profesionales.</p></article>
+                <article class="tarjeta"><h3 data-i18n="graphic_design">Diseño gráfico</h3><p data-i18n="graphic_design_desc">Carteles, logotipos y publicidad.</p></article>
+                <article class="tarjeta"><h3 data-i18n="social_media">Redes sociales</h3><p data-i18n="social_media_desc">Contenido visual para tu negocio.</p></article>
             </div>
         </section>
     </main>
     <section id="trabajos">
-        <h2>Nuestros trabajos</h2>
-        <p>Algunos ejemplos de nuestros diseños.</p>
+        <h2 data-i18n="work_title">Nuestros trabajos</h2>
+        <p data-i18n="work_desc">Algunos ejemplos de nuestros diseños.</p>
         <div class="galeria">
-            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500" alt="Diseño web">
-            <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=500" alt="Diseño gráfico">
-            <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500" alt="Redes sociales">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500" alt="Diseño web" data-i18n-alt="alt_web">
+            <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=500" alt="Diseño gráfico" data-i18n-alt="alt_graphic">
+            <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500" alt="Redes sociales" data-i18n-alt="alt_social">
         </div>
     </section>
     <section class="contacto" id="contacto">
-        <h2>Contacta con nosotros</h2>
-        <p>Cuéntanos qué necesitas para tu negocio.</p>
+        <h2 data-i18n="contact_title">Contacta con nosotros</h2>
+        <p data-i18n="contact_desc">Cuéntanos qué necesitas para tu negocio.</p>
         <form id="formulario" action="https://formspree.io/f/xqpbngpd" method="POST">
-            <input type="text" name="nombre" placeholder="Tu nombre" autocomplete="name" required>
-            <input type="email" name="email" placeholder="Tu correo electrónico" autocomplete="email" required>
-            <textarea name="mensaje" placeholder="Escribe tu mensaje" required></textarea>
-            <button type="submit">Enviar mensaje</button>
+            <input type="text" name="nombre" data-i18n-placeholder="name_placeholder" placeholder="Tu nombre" autocomplete="name" required>
+            <input type="email" name="email" data-i18n-placeholder="email_placeholder" placeholder="Tu correo electrónico" autocomplete="email" required>
+            <textarea name="mensaje" data-i18n-placeholder="message_placeholder" placeholder="Escribe tu mensaje" required></textarea>
+            <button type="submit" data-i18n="send">Enviar mensaje</button>
         </form>
     </section>
     <footer>
-        <p>© 2026 Pixel Studio | Todos los derechos reservados</p>
+        <p data-i18n="copyright">© 2026 Pixel Studio | Todos los derechos reservados</p>
     </footer>
-    <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="subir">↑ Volver arriba</button>
+    <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="subir" data-i18n="back_top">↑ Volver arriba</button>
     <script src="script.js"></script>
 </body>
 </html>
